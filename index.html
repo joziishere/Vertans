@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vertan | Industrial design and drafting studio</title>
+  <meta name="description" content="Vertan is an industrial design studio producing precise 2D drawings and 3D models of tools and machine parts for steel, petrochemical, mining and cement plants.">
+  <meta name="theme-color" content="#0B0D10">
+  <link rel="icon" href="images/VERTAN%20LOGOS.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/index.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="siteHeader">
+    <nav class="navbar" aria-label="Main navigation">
+
+      <a href="#home" class="brand" aria-label="Vertan home">
+        <img src="images/VERTAN%20LOGOS.png" alt="" class="Vertan_logo">
+        <span class="brand-name">Vertan</span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navMenu">
+        <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+      </button>
+
+      <div class="nav-menu" id="navMenu">
+        <ul class="nav-links">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">Studio</a></li>
+          <li><a href="#solutions" class="nav-link">Services</a></li>
+
+          <li class="has-dropdown">
+            <button class="nav-link dropdown-toggle" aria-expanded="false" aria-haspopup="true">
+              Industries
+              <svg class="chevron" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <ul class="dropdown" id="industryDropdown"></ul>
+          </li>
+
+          <li><a href="#projects" class="nav-link">Work</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+
+        <a href="#contact" class="btn btn-primary btn-sm">Request a drawing</a>
+      </div>
+
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <!-- ================= Hero ================= -->
+    <section id="home" class="hero">
+      <div class="wrap hero-inner">
+
+        <div class="hero-copy">
+          <p class="eyebrow">Vertan / Industrial design studio</p>
+          <h1>Built twice.<br><span class="hero-fade">First on paper.</span></h1>
+          <p class="hero-lead">
+            We draw industrial tools and machine parts in 2D and 3D, so the workshop
+            builds the part once and gets it right.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#contact" class="btn btn-primary">
+              Start a drawing
+              <svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8 3.5L12.5 8 8 12.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <a href="#solutions" class="btn btn-ghost">See our services</a>
+          </div>
+
+          <dl class="hero-proof">
+            <div>
+              <dt>Deliverables</dt>
+              <dd>2D and 3D</dd>
+            </div>
+            <div>
+              <dt>Formats</dt>
+              <dd>DWG, STEP, PDF</dd>
+            </div>
+            <div>
+              <dt>Turnaround</dt>
+              <dd>5 to 10 days</dd>
+            </div>
+          </dl>
+        </div>
+
+        <figure class="vertan-visual" data-reveal>
+          <div class="vertan-stage" id="vertanStage" tabindex="0">
+            <div class="stage-bar">
+              <span class="stage-title">Screw press shaft</span>
+              <span class="stage-meta">42CrMo4 / mm</span>
+              <button type="button" class="stage-toggle" id="stageToggle" aria-pressed="false">Edges only</button>
+            </div>
+            <canvas id="vertanCanvas" role="img" aria-label="Interactive 3D model of a screw press shaft. Drag to rotate."></canvas>
+            <span class="vertan-dim" id="dimLength">L 1180</span>
+            <span class="vertan-dim" id="dimDia">&#216;215</span>
+            <p class="stage-hint">Drag to rotate</p>
+          </div>
+          <figcaption class="stage-caption">
+            <span>Fig. 01 / Rebuilt from a worn part</span>
+            <span>Drg. VT-1180</span>
+          </figcaption>
+        </figure>
+
+      </div>
+    </section>
+
+    <!-- ================= Studio ================= -->
+    <section id="about" class="section">
+      <div class="wrap">
+        <div class="section-head" data-reveal>
+          <div>
+            <p class="eyebrow">01 / Studio</p>
+            <h2>Drawings that leave nothing to interpretation.</h2>
+          </div>
+          <p class="lede">
+            Vertan is a small industrial design studio. We work directly with workshops,
+            plants and fabricators, turning rough ideas and worn parts into documentation
+            that can be manufactured.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-copy" data-reveal>
+            <p>
+              Every project starts with something imperfect: a pencil sketch, a photograph
+              taken on the plant floor, or a part that failed in service. We rebuild the
+              geometry in CAD, resolve the open questions with your team, and draw every
+              dimension, tolerance and material note the machinist needs.
+            </p>
+            <p>
+              The result is a complete drawing set. Two dimensional views for the workshop,
+              a three dimensional model for review, and a file package in the formats your
+              suppliers already use.
+            </p>
+          </div>
+
+          <aside class="spec-panel" data-reveal>
+            <p class="spec-title">Studio at a glance</p>
+            <dl class="spec-list" id="studioSpecs"></dl>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= Services ================= -->
+    <section id="solutions" class="section">
+      <div class="wrap">
+        <div class="section-head" data-reveal>
+          <div>
+            <p class="eyebrow">02 / Services</p>
+            <h2>Four services, one drawing set.</h2>
+          </div>
+          <p class="lede">
+            Each service can stand alone, or run as a full package from first
+            sketch to final file.
+          </p>
+        </div>
+
+        <div class="cap-list" id="serviceList"></div>
+      </div>
+    </section>
+
+    <!-- ================= Industries ================= -->
+    <section id="industries" class="section band">
+      <div class="wrap">
+        <div class="section-head" data-reveal>
+          <div>
+            <p class="eyebrow">03 / Industries</p>
+            <h2>Drawn for plants that cannot stop.</h2>
+          </div>
+          <p class="lede">
+            We document the tools and parts that keep heavy industry running,
+            from the rolling mill to the kiln line.
+          </p>
+        </div>
+
+        <div class="industry-grid" id="industryGrid" data-reveal-group></div>
+      </div>
+    </section>
+
+    <!-- ================= Work ================= -->
+    <section id="projects" class="section">
+      <div class="wrap">
+        <div class="section-head" data-reveal>
+          <div>
+            <p class="eyebrow">04 / Selected work</p>
+            <h2>Recent drawing sets.</h2>
+          </div>
+          <p class="lede">
+            Three examples, with the notes that matter. Full drawings are
+            shared on request.
+          </p>
+        </div>
+
+        <div class="project-grid" id="projectGrid" data-reveal-group></div>
+      </div>
+    </section>
+
+    <!-- ================= Process ================= -->
+    <section id="process" class="section band">
+      <div class="wrap">
+        <div class="section-head" data-reveal>
+          <div>
+            <p class="eyebrow">05 / Process</p>
+            <h2>From sketch to file.</h2>
+          </div>
+          <p class="lede">
+            A short, fixed sequence. Two revision rounds are included in every project.
+          </p>
+        </div>
+
+        <div class="process-grid" id="processGrid" data-reveal-group></div>
+      </div>
+    </section>
+
+    <!-- ================= Contact ================= -->
+    <section id="contact" class="section contact">
+      <div class="wrap">
+
+        <div class="contact-grid">
+
+          <div class="contact-copy" data-reveal>
+            <p class="eyebrow">06 / Contact</p>
+            <h2>Send a sketch.<br>We will send a drawing.</h2>
+            <p class="contact-lede">
+              Tell us what the part is and how it will be made. Attach a photo or a
+              drawing if you have one. We reply with a quote within two working days.
+            </p>
+
+            <div class="contact-list">
+              <div class="contact-item">
+                <span class="contact-label">Email</span>
+                <a href="mailto:" class="contact-value link" id="contactEmail"></a>
+              </div>
+              <div class="contact-item">
+                <span class="contact-label">Studio</span>
+                <span class="contact-value" id="contactLocation"></span>
+              </div>
+              <div class="contact-item">
+                <span class="contact-label">Hours</span>
+                <span class="contact-value" id="contactHours"></span>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-card" data-reveal>
+            <div class="form-head">
+              <h3>Start a drawing request</h3>
+              <span>Ref. VT-RFQ</span>
+            </div>
+
+            <div class="form-success" id="formSuccess" tabindex="-1" hidden>
+              <span class="success-mark" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              <p class="success-eyebrow">Request received</p>
+              <h4>We have your drawing request.</h4>
+              <p>Your reference is <strong id="successReference"></strong>. We reply within two working days.</p>
+              <p class="success-note">Need to add a file? Reply to the confirmation email with the attachment.</p>
+            </div>
+
+            <form id="rfqForm" action="inquiries/" method="post" enctype="multipart/form-data" novalidate data-studio-email="">
+
+              <div class="field-row">
+                <div class="field">
+                  <label for="rfqName">Name</label>
+                  <input type="text" id="rfqName" name="name" autocomplete="name" maxlength="120" required>
+                </div>
+                <div class="field">
+                  <label for="rfqCompany">Company (optional)</label>
+                  <input type="text" id="rfqCompany" name="company" autocomplete="organization" maxlength="160">
+                </div>
+              </div>
+
+              <div class="field-row">
+                <div class="field">
+                  <label for="rfqEmail">Email</label>
+                  <input type="email" id="rfqEmail" name="email" autocomplete="email" maxlength="254" required>
+                </div>
+                <div class="field">
+                  <label for="rfqPhone">Phone (optional)</label>
+                  <input type="tel" id="rfqPhone" name="phone" autocomplete="tel" maxlength="40">
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="rfqMessage">What are we drawing?</label>
+                <textarea id="rfqMessage" name="message" rows="4" required placeholder="Part, size, material, and how it will be manufactured."></textarea>
+              </div>
+
+              <div class="field">
+                <label for="rfqFiles">Drawing or photo (optional)</label>
+                <input type="file" id="rfqFiles" name="attachments" multiple accept=".pdf,.dwg,.dxf,.step,.stp,.igs,.iges,.stl,.obj,.zip,.rar,.7z,.png,.jpg,.jpeg,.webp" aria-describedby="rfqFileHint">
+                <p class="field-hint" id="rfqFileHint">PDF, CAD, ZIP or photos. Up to 5 files, 25 MB each.</p>
+              </div>
+
+              <div class="hp-field" aria-hidden="true">
+                <label for="rfqWebsite">Website</label>
+                <input type="text" id="rfqWebsite" name="website" tabindex="-1" autocomplete="off">
+              </div>
+
+              <button type="submit" class="btn btn-dark form-submit" id="formSubmit">
+                Send request
+                <svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8 3.5L12.5 8 8 12.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+
+              <p class="form-note">Your files stay private. We use them only to prepare the quote.</p>
+              <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#home" class="brand" aria-label="Vertan home">
+            <img src="images/VERTAN%20LOGOS.png" alt="" class="Vertan_logo">
+            <span class="brand-name">Vertan</span>
+          </a>
+          <p class="footer-tagline">Industrial design and drafting studio. 2D drawings, 3D models and documentation for heavy industry.</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="#about">Studio</a></li>
+            <li><a href="#solutions">Services</a></li>
+            <li><a href="#industries">Industries</a></li>
+            <li><a href="#projects">Work</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="mailto:" id="footerEmail"></a></li>
+            <li id="footerLocation"></li>
+            <li><a href="#contact">Request a drawing</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; <span id="footerYear">2026</span> Vertan. All rights reserved.</span>
+        <span>2D / 3D / Documentation</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/three.min.js"></script>
+  <script src="js/vertan-3d.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
